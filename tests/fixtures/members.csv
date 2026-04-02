@@ -1,0 +1,4 @@
+id,first_name,last_name,email,gender,ip_address
+1,John,Smith,john.smith@example.com,Male,192.168.1.1
+2,Jane,Doe,jane.doe@example.com,Female,192.168.1.2
+3,Alex,Johnson,alex.johnson@example.com,Non-binary,192.168.1.3
